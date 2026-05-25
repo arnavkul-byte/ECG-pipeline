@@ -1,0 +1,8 @@
+torch>=2.4.0
+transformers>=4.55.0
+accelerate>=0.34.0
+huggingface_hub>=0.24.0
+pillow>=10.0.0
+pydantic>=2.5.0
+llama-cpp-python>=0.3.4
+bitsandbytes>=0.43.0
