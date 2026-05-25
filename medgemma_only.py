@@ -52,11 +52,9 @@ def generate_report(model, processor, image, cfg=Config) -> str:
         generation = model.generate(
             **inputs,
             max_new_tokens=cfg.medgemma_max_new_tokens,
-            do_sample=False,
-        )
+            do_sample=False)
     generated = generation[0][input_len:]
     return processor.decode(generated, skip_special_tokens=True)
-
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="ECG image → MedGemma clinical report")
